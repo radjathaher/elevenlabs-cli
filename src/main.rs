@@ -82,6 +82,7 @@ fn run() -> Result<()> {
 
 fn build_cli(tree: &CommandTree) -> Command {
     let mut cmd = Command::new("elevenlabs")
+        .version(env!("CARGO_PKG_VERSION"))
         .about("ElevenLabs API CLI")
         .subcommand_required(true)
         .arg_required_else_help(true)
